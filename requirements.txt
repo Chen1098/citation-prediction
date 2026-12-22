@@ -1,0 +1,5 @@
+# predict.py
+fastembed==0.10.0
+numpy==2.5.5
+# experiments only; also run: python -m spacy download en_core_web_sm
+spacy==3.8.21

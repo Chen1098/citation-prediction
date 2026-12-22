@@ -1,0 +1,7 @@
+# Provided data, and pages built from it
+citation prediction/
+*.html
+# Experiment output; the final results are task1_predictions.jsonl and task2_predictions.jsonl
+predicted_pairs.jsonl
+__pycache__/
+.DS_Store
